@@ -1,0 +1,978 @@
+[
+  {
+    "id": 1,
+    "requirement": "Native Codex subagents with global availability.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md",
+      "docs/INSTALLATION.md",
+      "docs/installed-native-probe.json"
+    ],
+    "evidence": "Approved 44-file global installation; actual installed home lists 26 skills and nine native spawn role descriptors; unchanged pre-existing fingerprints.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 2,
+    "requirement": "Overseer plans, delegates and directly implements when necessary.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 3,
+    "requirement": "Dynamic worker intelligence according to task requirements.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 4,
+    "requirement": "Independent execution within approved scope; suggest improvements.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 5,
+    "requirement": "Automatic activation with manual override.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 6,
+    "requirement": "Adaptive balance of quality, speed and resource consumption.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 7,
+    "requirement": "Maximum six concurrent workers.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py"
+    ],
+    "evidence": "Atomic process claims, ownership/dependencies, QA fields and checkpoint drift tests.",
+    "remaining": "Cooperative local ledger only; native dispatch/termination reconciliation and failure-state recovery pending."
+  },
+  {
+    "id": 8,
+    "requirement": "Independent QA and Overseer review.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Evidence/reviewer identity guards plus independent foundation review.",
+    "remaining": "Native scope/QA automation incomplete; caller-supplied evidence is not independently authenticated."
+  },
+  {
+    "id": 9,
+    "requirement": "Global and project knowledge.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 10,
+    "requirement": "Approved scope; ask before destructive or architectural changes.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Evidence/reviewer identity guards plus independent foundation review.",
+    "remaining": "Native scope/QA automation incomplete; caller-supplied evidence is not independently authenticated."
+  },
+  {
+    "id": 11,
+    "requirement": "Nine permanent specialist profiles plus temporary specialists on demand.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/SKILL.md",
+      "skills/fnz/references/commands.md",
+      "docs/native-probe.json",
+      "docs/INSTALLATION.md",
+      "docs/installed-native-probe.json"
+    ],
+    "evidence": "Approved 44-file global installation; actual installed home lists 26 skills and nine native spawn role descriptors; unchanged pre-existing fingerprints.",
+    "remaining": "Live invocation/argument handling, custom-profile selection and worker skill inheritance pending."
+  },
+  {
+    "id": 12,
+    "requirement": "Live progress and consolidated final reporting.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/core.md",
+      "report.md"
+    ],
+    "evidence": "Compact progress and consolidated report in this implementation session.",
+    "remaining": "Validate reporting behavior across representative native tasks."
+  },
+  {
+    "id": 13,
+    "requirement": "Software engineering, academic, research and general technical workloads.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 14,
+    "requirement": "Both main command and individual shortcuts.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/SKILL.md",
+      "skills/fnz/references/commands.md",
+      "docs/native-probe.json",
+      "docs/INSTALLATION.md",
+      "docs/installed-native-probe.json"
+    ],
+    "evidence": "Approved 44-file global installation; actual installed home lists 26 skills and nine native spawn role descriptors; unchanged pre-existing fingerprints.",
+    "remaining": "Live invocation/argument handling, custom-profile selection and worker skill inheritance pending."
+  },
+  {
+    "id": 15,
+    "requirement": "Lightweight automatic routing, full swarm on command.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/SKILL.md",
+      "skills/fnz/references/commands.md",
+      "docs/native-probe.json"
+    ],
+    "evidence": "26 skills discovered by live isolated app-server; nine profile TOMLs parse.",
+    "remaining": "Live invocation/argument handling, custom-profile selection and worker skill inheritance pending."
+  },
+  {
+    "id": 16,
+    "requirement": "Allow optional external models and API providers.",
+    "status": "deferred",
+    "files": [
+      "registries/extensions.json",
+      "core/state.py"
+    ],
+    "evidence": "Optional paid execution disabled; non-native ledger adapter claims rejected.",
+    "remaining": "Authorized provider adapter, privacy scopes and monetary reservation implementation deferred."
+  },
+  {
+    "id": 17,
+    "requirement": "Reduce workers first, preserve Overseer intelligence and ask before exceeding budget.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 18,
+    "requirement": "Strong head preference with reasoning adapted to complexity; refined by SIOP so actual model/effort are user-selected and changes are recommended only.",
+    "status": "verified",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Verified foundation boundary only; later host changes require revalidation."
+  },
+  {
+    "id": 19,
+    "requirement": "Controlled collaboration within assignments, visible to Overseer.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py"
+    ],
+    "evidence": "Atomic process claims, ownership/dependencies, QA fields and checkpoint drift tests.",
+    "remaining": "Cooperative local ledger only; native dispatch/termination reconciliation and failure-state recovery pending."
+  },
+  {
+    "id": 20,
+    "requirement": "Workers may claim preapproved tasks within specialization.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py"
+    ],
+    "evidence": "Atomic process claims, ownership/dependencies, QA fields and checkpoint drift tests.",
+    "remaining": "Cooperative local ledger only; native dispatch/termination reconciliation and failure-state recovery pending."
+  },
+  {
+    "id": 21,
+    "requirement": "Native-first with lightweight local scripts where necessary.",
+    "status": "verified",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Verified foundation boundary only; later host changes require revalidation."
+  },
+  {
+    "id": 22,
+    "requirement": "Local files initially, optional database later; refined by NotedBro primary memory with local fallback.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 23,
+    "requirement": "Learn from results and suggest rule improvements for owner approval.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/core.md",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Milestone proposals and cross-project suggestion policy.",
+    "remaining": "Verified learning history and recurring workflow evidence pipeline pending."
+  },
+  {
+    "id": 24,
+    "requirement": "Risk-based independent QA with mandatory checks for substantial changes.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Evidence/reviewer identity guards plus independent foundation review.",
+    "remaining": "Native scope/QA automation incomplete; caller-supplied evidence is not independently authenticated."
+  },
+  {
+    "id": 25,
+    "requirement": "Live assignments, meaningful findings, blockers and final report.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/core.md",
+      "report.md"
+    ],
+    "evidence": "Compact progress and consolidated report in this implementation session.",
+    "remaining": "Validate reporting behavior across representative native tasks."
+  },
+  {
+    "id": 26,
+    "requirement": "Separate Git repository with global installation and updates.",
+    "status": "partial",
+    "files": [
+      "core/install.py",
+      "tests/test_install.py",
+      "docs/INSTALLATION.md"
+    ],
+    "evidence": "Separate local Git repository, approved 44-file global install, clean readback and doctor; disposable lifecycle/update/rollback tests.",
+    "remaining": "Remote distribution/license choice and actual native runtime behavior remain pending; no publishing or push authorized."
+  },
+  {
+    "id": 27,
+    "requirement": "Create checkpoints and resume when allowance becomes available.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py",
+      "verification/recovery.py",
+      "scripts/session.py",
+      "tests/test_recovery.py"
+    ],
+    "evidence": "Selected-source/Git/settings/skills/approval/frozen-reference recovery tests; caller-selected paths, explicit user request and no automatic execution.",
+    "remaining": "Native termination/failure integration and real interrupted worker recovery pending; caller-supplied evidence is not authenticated."
+  },
+  {
+    "id": 28,
+    "requirement": "NotedBro as primary memory, FNZ local files as fallback.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 29,
+    "requirement": "Automatic retrieval when relevant, with manual override.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 30,
+    "requirement": "Automatically save verified findings; ask before changing important decisions.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 31,
+    "requirement": "Workers receive relevant context and propose updates; Overseer controls persistent writes.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 32,
+    "requirement": "Use existing project folders and a dedicated FNZ folder for orchestration records.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 33,
+    "requirement": "Hybrid search beginning with lightweight local retrieval; optional semantic search later.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 34,
+    "requirement": "Host-independent, supporting compatible AI tools through optional adapters or MCP.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 35,
+    "requirement": "Share only necessary, authorized and sanitized external context.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 36,
+    "requirement": "Verify contradictory knowledge/code, preserve frozen decisions and flag conflicts.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 37,
+    "requirement": "Suggest relevant cross-project solutions without automatically applying them.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 38,
+    "requirement": "Independently installable, configurable and removable extension.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 39,
+    "requirement": "Audit and reuse existing NotedBro functionality; add adapters without breaking it.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 40,
+    "requirement": "Lightweight assessment every request; deeper assessment for complex tasks and failures.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 41,
+    "requirement": "Automatically compensate for minor gaps; pause affected work for significant unresolved risks.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 42,
+    "requirement": "Stronger specialist compensation automatically within approved resource limits.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 43,
+    "requirement": "Diagnose actual intelligence gap and choose most resource-efficient remedy.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 44,
+    "requirement": "Allow bounded continuation with stricter verification; pause unresolved critical-risk changes.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 45,
+    "requirement": "Overqualification notification only when reducing intelligence could meaningfully conserve resources.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 46,
+    "requirement": "Adapt retry limits to complexity, evidence and remaining resources.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 47,
+    "requirement": "Treat unavailable session capabilities as unknown; ask only when materially relevant.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 48,
+    "requirement": "Learn from verified results in NotedBro; propose policy improvements for approval.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 49,
+    "requirement": "Compact assessment for substantial tasks; actionable warnings when necessary.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 50,
+    "requirement": "Dynamic skill assignment, third-party support, safety auditing and on-demand loading.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 51,
+    "requirement": "Automatic skill discovery for meaningful expertise gaps, with manual override.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 52,
+    "requirement": "Automatically install previously approved versions; request approval for new skills.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 53,
+    "requirement": "Skills.sh, GitHub, official repositories and approved custom sources.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 54,
+    "requirement": "Wrap Vercel Skills CLI with FNZ safety, compatibility and resource policies.",
+    "status": "deferred",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 55,
+    "requirement": "Automatically recommend global, project-specific or temporary installation scope.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 56,
+    "requirement": "Create custom draft skills, validate and request approval before persistent installation.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 57,
+    "requirement": "Dynamically combine the smallest sufficient set of compatible skills.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 58,
+    "requirement": "Mandatory instruction, script, dependency, permission and provenance audits.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 59,
+    "requirement": "Automatically detect updates; audit changes and request approval before applying.",
+    "status": "deferred",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 60,
+    "requirement": "Evaluate using reputation, compatibility, security and verified task performance.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 61,
+    "requirement": "Detect recurring workflows, draft reusable skills and recommend for approval.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 62,
+    "requirement": "Check installed skills and cached knowledge first; bounded external searches when justified.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 63,
+    "requirement": "Pin approved versions, track changes and support rollback.",
+    "status": "deferred",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 64,
+    "requirement": "Follow the Agent Skills standard; support compatible AI hosts where possible.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 65,
+    "requirement": "Stop using ineffective/incompatible skills for the affected task, record failure and recommend alternatives.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 66,
+    "requirement": "Balanced default profile: optimize quality, speed and consumption.",
+    "status": "verified",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Verified foundation boundary only; later host changes require revalidation."
+  },
+  {
+    "id": 67,
+    "requirement": "Automatic profile adjustment within approved limits; notify before significant escalation.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 68,
+    "requirement": "Start with zero workers; dynamically activate 1\u20132 when beneficial.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 69,
+    "requirement": "Three to six workers only when meaningful parallelization benefits justify additional consumption.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 70,
+    "requirement": "Consolidate into five functional layers using native features and lightweight scripts.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 71,
+    "requirement": "No mandatory background services; temporary processes only when necessary.",
+    "status": "verified",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Verified foundation boundary only; later host changes require revalidation."
+  },
+  {
+    "id": 72,
+    "requirement": "Adaptive context compression preserving requirements, evidence and frozen decisions.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 73,
+    "requirement": "Maintain mandatory risk-based verification; checkpoint if resources are insufficient.",
+    "status": "partial",
+    "files": [
+      "core/state.py",
+      "tests/test_state.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Evidence/reviewer identity guards plus independent foundation review.",
+    "remaining": "Native scope/QA automation incomplete; caller-supplied evidence is not independently authenticated."
+  },
+  {
+    "id": 74,
+    "requirement": "Bounded adaptive skill searches, stop when a sufficiently suitable skill is found.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/skills.md",
+      "scripts/validate.py"
+    ],
+    "evidence": "Native skill packaging and local validation; governed lifecycle procedures only.",
+    "remaining": "Third-party audit records, reviewed CLI pin, approval-bound acquisition, history and rollback integration pending."
+  },
+  {
+    "id": 75,
+    "requirement": "Minimum relevant NotedBro retrieval, expand progressively as needed.",
+    "status": "partial",
+    "files": [
+      "extensions/notedbro.py",
+      "tests/test_memory.py",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Synthetic bounded read-only retrieval tests; disabled-by-default adapter.",
+    "remaining": "Real mapping, approved writes, conflict-safe learning/fallback sync and extension lifecycle pending."
+  },
+  {
+    "id": 76,
+    "requirement": "Unknown subscription allowance: conservative defaults and observed usage signals; ask only when necessary.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 77,
+    "requirement": "External paid providers only when meaningfully beneficial and within explicitly authorized budget.",
+    "status": "deferred",
+    "files": [
+      "registries/extensions.json",
+      "core/state.py"
+    ],
+    "evidence": "Optional paid execution disabled; non-native ledger adapter claims rejected.",
+    "remaining": "Authorized provider adapter, privacy scopes and monetary reservation implementation deferred."
+  },
+  {
+    "id": 78,
+    "requirement": "Self-improvement at meaningful milestones or recurring inefficiencies.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/core.md",
+      "skills/fnz/references/memory.md"
+    ],
+    "evidence": "Milestone proposals and cross-project suggestion policy.",
+    "remaining": "Verified learning history and recurring workflow evidence pipeline pending."
+  },
+  {
+    "id": 79,
+    "requirement": "Build a lightweight native foundation, then progressively introduce validated capabilities.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 80,
+    "requirement": "Disable or defer optional functionality causing significant overhead, investigate and recommend improvements.",
+    "status": "partial",
+    "files": [
+      "core/control.py",
+      "tests/test_control.py",
+      "skills/fnz/references/core.md"
+    ],
+    "evidence": "Pure zero-first routing, host/profile caps, conservative unknown state and escalation tests.",
+    "remaining": "Native behavioral validation and automatic lifecycle integration pending."
+  },
+  {
+    "id": 81,
+    "requirement": "Compare quality, tokens, usage, latency, CPU, memory and storage against native Codex where measurable.",
+    "status": "partial",
+    "files": [
+      "benchmarks/measure.py",
+      "docs/benchmark-local.json"
+    ],
+    "evidence": "Measured local deterministic overhead; no numerical savings claim.",
+    "remaining": "Equivalent native model task baselines and all nine comparison scenarios pending."
+  },
+  {
+    "id": 82,
+    "requirement": "Compact live updates for meaningful events; detailed reports on demand.",
+    "status": "partial",
+    "files": [
+      "skills/fnz/references/core.md",
+      "report.md"
+    ],
+    "evidence": "Compact progress and consolidated report in this implementation session.",
+    "remaining": "Validate reporting behavior across representative native tasks."
+  },
+  {
+    "id": "SIOP",
+    "requirement": "Current user-selected parent session is the sole Overseer; no silent model/effort override.",
+    "status": "verified",
+    "files": [
+      "core/control.py",
+      "agents/fnz-probe.toml",
+      "tests/test_control.py"
+    ],
+    "evidence": "No replacement head or model override; reviewer inherited active session. FNZ performed no global install/config writes; observed user config defaults stayed the same, but file hash drift is recorded in report.md.",
+    "remaining": "Exact active client model/effort metadata remains unknown; no default-config inference."
+  }
+]

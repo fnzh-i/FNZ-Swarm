@@ -1,0 +1,17 @@
+{
+  "notedbro": {
+    "default_enabled": false,
+    "capabilities": [
+      "scoped-read"
+    ],
+    "write": "blocked pending approved conflict-safe adapter"
+  },
+  "providers": {
+    "enabled": false,
+    "budget_usd": 0
+  },
+  "skills_cli": {
+    "enabled": false,
+    "reviewed_version": null
+  }
+}

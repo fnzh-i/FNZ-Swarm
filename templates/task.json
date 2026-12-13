@@ -1,0 +1,17 @@
+{
+  "id": "example",
+  "objective": "Implement one approved bounded change",
+  "role": "forge",
+  "files": [
+    "src/example.py"
+  ],
+  "dependencies": [],
+  "acceptance": [
+    "specified regression passes"
+  ],
+  "preserved": [
+    "FROZEN decisions and existing behavior"
+  ],
+  "retry_limit": 2,
+  "approved": true
+}

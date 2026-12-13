@@ -1,0 +1,16 @@
+{
+  "kind": "deterministic in-process microbenchmark; no model calls",
+  "platform": "Darwin arm64",
+  "python": "3.9.6",
+  "samples": 1000,
+  "route_median_ns": 792.0,
+  "route_p95_ns": 834,
+  "source_bytes_including_logo_and_docs": 483937,
+  "process_maxrss_bytes": 13713408,
+  "mandatory_fnz_idle_processes": 0,
+  "extra_api_requests": 0,
+  "api_spend_usd": 0,
+  "native_model_comparison": "pending equivalent-task baseline",
+  "subscription_allowance": null,
+  "tokens": null
+}
