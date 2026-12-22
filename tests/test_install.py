@@ -1,3 +1,4 @@
+import json
 import shutil
 from pathlib import Path
 import subprocess
@@ -40,6 +41,21 @@ class InstallationTests(unittest.TestCase):
         self.assertEqual((self.home/'config.toml').read_text(),'model = "unchanged"\n')
         self.assertEqual((self.home/'AGENTS.md').read_text(),'existing instructions\n')
         self.assertEqual((self.skills/'unrelated/SKILL.md').read_text(),'existing skill')
+
+    def test_disposable_installed_high_mode_helper_imports_and_previews(self):
+        self.installer.apply()
+        helper = self.skills/'fnz/scripts/fnz.py'
+        result = subprocess.run(['python3','-B',str(helper),'route','--mode','megazerg',
+                                 '--agents','128','--host-capacity','6',
+                                 '--independent-tasks','128'],capture_output=True,text=True)
+        self.assertEqual(result.returncode,0,result.stderr)
+        route = json.loads(result.stdout)
+        self.assertTrue(route['warning_required'])
+        self.assertFalse(route['dispatch_allowed'])
+        self.assertEqual(route['effective_parallel_ceiling'],2)
+        self.assertTrue((self.skills/'fnz/scripts/core/orchestration.py').is_file())
+        self.assertFalse((self.home/'fnz-swarm/resource-consent').exists())
+        self.assertEqual(self.installer.plan()['actions'],[])
 
     def test_refuse_unmanaged_collision_even_identical(self):
         (self.skills/'fnz').mkdir()

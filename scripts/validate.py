@@ -4,8 +4,10 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 
 
 def validate():
@@ -24,6 +26,29 @@ def validate():
         for file in row['files']:
             if not (ROOT/file).is_file():
                 errors.append('missing requirement source: '+file)
+    # Additive policy linkage, not a rewrite of frozen requirement IDs/hashes.
+    from core.profiles import POLICY_VERSION, TOTAL_CAPS
+    from core.consent import MODE_LIMITS, POLICY_VERSION as CONSENT_VERSION
+    overlay = json.loads((ROOT/'registries/elastic-high-scale.json').read_text())
+    if (overlay.get('original_requirements') != [7, 69, 'SIOP']
+            or overlay.get('status') != 'approved-source-only'
+            or overlay.get('policy_version') != POLICY_VERSION
+            or CONSENT_VERSION != POLICY_VERSION
+            or overlay.get('requested_total_ceiling') != TOTAL_CAPS
+            or overlay.get('ordinary_parallel_ceiling') != 6
+            or overlay.get('resource_acknowledgment_required') is not True
+            or overlay.get('extra_api_budget_usd') != 0
+            or MODE_LIMITS != {'megacook': 6, 'zerg': 32, 'megazerg': 128,
+                                'megacook+zerg': 32, 'megacook+megazerg': 128}):
+        errors.append('invalid elastic policy overlay or consent-cap mismatch')
+    for key in ('source_decision', 'policy_reference'):
+        file = ROOT/overlay[key]
+        if not file.is_file() or overlay['decision'] not in file.read_text():
+            errors.append('missing elastic policy decision link: '+key)
+    for portable in ('commands.py', 'profiles.py', 'resources.py', 'consent.py',
+                     'scheduler.py', 'host_contract.py', 'orchestration.py'):
+        if not (ROOT/'core'/portable).is_file():
+            errors.append('missing portable high-mode module: '+portable)
     skills = sorted((ROOT/'skills').glob('*/SKILL.md'))
     for file in skills:
         text = file.read_text()

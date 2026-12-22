@@ -46,3 +46,15 @@ Official references consulted: [Codex subagents](https://developers.openai.com/c
 [actual find-skills source](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md).
 Current docs redirect to ChatGPT Learn; local evidence takes precedence for the
 installed binary. No model names or flags from research were installed as defaults.
+
+
+## 2026-12-23 v4.5 isolated-source recheck
+
+The isolated app-server metadata probe discovered 26 FNZ skill packages and nine
+custom native role descriptors, with no discovery failures and no inference.
+It saw native spawn model/effort arguments and status/interrupt descriptors,
+but did not establish actual worker capacity, actual model entitlement or reliable
+close/reuse behavior. Native high-scale dispatch is therefore not established.
+All 128 reservations/waves in tests and benchmark are synthetic; real
+subscription usage remains unknown. Newly added portable modules are present
+in disposable managed payloads; the actual installed v4.4 bytes remain untouched.

@@ -1,3 +1,15 @@
+# FNZ Swarm v4.5 source extension — 2026-12-23
+
+- Composable MEGACOOK, ZERG and MEGAZERG with policy-bounded 32/128 targets,
+  preserving ordinary six-worker mode and the session-inherited Overseer.
+- First-use/expanded envelope warning, revision-scoped local acknowledgment,
+  cancellation/reduction/revocation and no paid fallback.
+- Elastic dependency scheduler, atomic reservations, typed lifecycle and
+  reviewer evidence, scope leases, bounded retries and guarded wave commands.
+- Extended disposable recovery, native descriptor observations, source policy
+  traceability and regression coverage; real large-scale native execution
+  remains unverified. No global installation update in this source pass.
+
 # Changelog
 
 ## 4.4 foundation (unreleased)

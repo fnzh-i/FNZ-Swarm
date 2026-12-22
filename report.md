@@ -1,69 +1,123 @@
-Install the approved FNZ foundation and strengthen checkpoint recovery
+# FNZ Swarm v4.5 — MEGACOOK, ZERG and MEGAZERG source implementation
 
-On December 14, 2026, applied the explicitly approved 44-file global installation.
-The payload exactly matched the reviewed SHA-256
-`00e3bb36635f37e3e466f9be95f5032c9293dda7ae2c75e16c139d2d85eeeb9d`.
-Before applying, all 36 foundation tests, frozen-source validation and checkpoint
-readback passed. Existing user config SHA-256 matched the previous session's
-final state; the earlier drift remains unexplained and was not overwritten.
+Date: December 23, 2026 (Asia/Manila).
+Branch: `feat/megacook-megazerg-orchestration`, based on `origin/main` at
+`1f91c1fdef7e5c1e122381f11e504158770bb80c`.
+Status: source implemented and independently reviewed; real global update and native high-scale runtime verification pending.
 
-Actual global changes: 26 command entrypoints, four shared references, five Python
-helpers and nine native profiles, plus private ownership/rollback metadata.
-Post-install readback confirms 44 owned files match, no pending actions/conflicts,
-and all 71 pre-existing file/symlink fingerprints are unchanged. Global config and
-instruction files were not edited. Existing skills and integration references
-remain intact. No persistent knowledge adapter write/sync was performed; no
-third-party skill, provider or startup instruction merge was activated.
+## Summary
+Add elastic MEGACOOK, ZERG and MEGAZERG orchestration
 
-Installed verification: the installed helper runs SOLO with zero workers; doctor
-is clean. Real installed Codex metadata lists all 26 skills and actual native spawn
-role descriptors expose all nine profiles. The temporary metadata server was
-terminated. No inference or paid API call was made. Profile dispatch, skill menu
-interaction and worker inheritance remain unverified; metadata is not execution.
+## Description
 
-Continued source implementation: `verification/recovery.py` and `scripts/session.py`
-add selected source hashes, Git branch/HEAD/status/remote-config digests, explicit
-settings/skill-manifest/approval/frozen-decision references, observed session data,
-user-request gating and no automatic execution. Current reference paths come from
-the caller rather than the checkpoint. No config or credential bytes are stored.
-These source additions do not change the approved installed payload.
+Add composable quality and breadth controls, capability-aware worker allocation,
+first-use resource consent and elastic dependency scheduling. Implement atomic
+work ownership and reservation lifecycle, typed native/independent QA evidence,
+bounded retries, recovery and guarded wave commands. Preserve existing ordinary
+modes, the user-selected Overseer, frozen requirements, no-paid-fallback and
+authorization safeguards. Extend regression, synthetic capacity, disposable
+installer and isolated native metadata verification.
 
-Changed source files: recovery utility/CLI, new recovery and probe tests,
-`scripts/native_probe.py`, README/changelog/report, compatibility/installation/
-recovery/status/security/command/traceability docs and requirements registry.
-Existing core modules, command skills, native profiles, master plan, implementation
-prompt and logo are unchanged from the approved payload/frozen source.
+## What changed and why
 
-Tests: 50 behavioral/regression tests pass on Python 3.9.6. Coverage now includes
-source/Git/settings/skills/approval/decision/session drift, wrong repo and reference
-relocation, caller-selected read paths, missing/symlink references, CLI capture/
-verify and changed-approval failure. A CLI argument-order defect found during the
-new full-flow test was fixed. Distribution validation reports zero errors across
-26 skills, nine profiles and all 82 requirements plus SIOP.
+| Area | Files and outcome |
+|---|---|
+| Mode and model routing | `core/control.py`, `commands.py`, `profiles.py`, `resources.py`; composable high-mode aliases, strict command parser, effective total and parallel ceilings, warnings and resource bounds. |
+| First-use resource consent | `core/consent.py` and CLI consent operations; read-only preview, exact resource envelope, scoped/versioned revision, explicit proceed/reduce/cancel/revoke, private file and locked atomic write, re-warning on material escalation. |
+| Elastic scheduler | `core/scheduler.py`, `core/state.py`, `templates/task.json`; DAG validation, ready queue, atomic reservation, read/write scope and ownership, verified dependency/review, bounded attempts and stale callbacks, 128 synthetic reservations, lifecycle and evidence checks. Legacy Ledger stays 0..6. |
+| Native capability and orchestration | `core/host_contract.py`, `core/orchestration.py`, `scripts/fnz.py`, `scripts/native_probe.py`; explicit normalization of observed host capacity, model ranking with unknown stronger candidates blocked, guarded wave initialization/preview/reserve/event/status. Source helper does not itself launch native workers. |
+| Recovery and install | `verification/recovery.py`, `scripts/session.py`, `tests/test_install.py`; allow explicit pending-only ledger migration with backup; current consent/policy/live IDs required on elastic resume; disposable managed payload import/update/rollback; real installed state is not changed. |
+| Decision and docs | `registries/elastic-high-scale.json`, `docs/DECISIONS/elastic-high-scale.md`, `docs/MEGACOOK_MEGAZERG_PLAN.md`, shared policy/command references, README, CHANGELOG and implementation/compatibility/architecture/recovery/benchmark docs. |
+| Validation | `scripts/validate.py`, expanded/new tests; policy-linked modules and exact original 83 traceability rows remain verifiable. |
 
-Independent QA reviewed recovery and installed-probe changes. It found that name
-matching could misreport profile discovery from skill descriptions alone. The
-probe now inspects native spawn_agent role descriptors, with three regression
-tests. Independent negative control (skills-only, no agent files) correctly reports
-zero roles. Independent recheck passed 49 tests with no remaining findings; the
-final added CLI test also passes after the argument parsing fix. Original foundation
-review findings remain resolved. Limits are documented, not represented as hard
-sandbox enforcement.
+### Feature interface
 
-Resource use: no added paid API spend, no routing-only inference calls or mandatory
-services. One existing native reviewer thread was reused; no extra head or recursive
-spawn. Exact subscription usage/allowance remains unknown. No live model workload
-benchmark was run. Existing benchmark data is only the prior deterministic helper
-measurement, not savings evidence.
+```text
+$fnz megacook <task>
+$fnz zerg --agents 16 <task>
+$fnz megazerg --agents 64 <task>
+$fnz megacook megazerg --agents 128 <task>
+```
 
-Remaining: live mode/role dispatch and worker skill inheritance; native cancellation,
-termination and failed-task integration; automatic startup activation; governed
-third-party acquisition; real knowledge mapping, approved learning/fallback/sync;
-optional provider adapters; equivalent native quality/resource baselines. Current
-work is an installed incremental foundation, not completed v4.4. License/remote
-remain undecided; no commit, push, PR or release occurred. Source-only recovery
-can run from this checkout; no further global update was applied.
+The mode ceilings are 6 ordinary/MEGACOOK alone, 32 ZERG and 128 MEGAZERG.
+Requested counts are clamped and reported against selected policy and actual
+verified host capacity; unknown allowance or missing quantified safe resource
+ceiling conservatively caps high-mode proposals at two when host is known.
+The warning must be acknowledged before real high-mode admission, and again
+if the resource envelope materially escalates. Record requested distinct
+worker ceiling, actual distinct workers, peak live workers, work packages and
+attempts separately. Never misrepresent a synthetic test as actual agents.
 
-Evidence: docs/INSTALLATION.md, docs/installed-native-probe.json, docs/RECOVERY.md,
-docs/IMPLEMENTATION_STATUS.md and registries/requirements.json. Private installation
-fingerprints, approval record and resumable checkpoints live only in ignored .fnz/.
+## What was preserved
+
+- Historical frozen `docs/MASTER_PLAN.md`, `docs/IMPLEMENTATION_PROMPT.md`,
+  logo and corresponding digests; 82 IDs + SIOP. Only the reviewed high-mode
+  policy overlay supersedes requirements 7/69 in its limited intended scope.
+- Existing 26 skill packages and nine role profiles, baseline normal mode
+  six-worker ceiling, user-selected Overseer, zero initial workers, no
+  recursive workers, no external paid fallback, scope/approval and risk-based QA.
+- Unrelated workspace and user configuration, global installed v4.4 skills,
+  existing runtime consent records and private data. No real consent was saved.
+- Existing remote `feat/native-foundation` retained. At user instruction
+  GitHub `main` was created from the unchanged old remote baseline and
+  confirmed as the new repository default. No v4.5 feature changes were pushed,
+  committed or merged. There were no existing open PRs at the transition.
+
+## Verification evidence
+
+| Check | Result |
+|---|---|
+| Full standard-library regression suite | **138 tests passed** |
+| Distribution validation | **26 skills, nine profiles, 83 requirement rows, zero errors** |
+| Isolated native app-server/descriptor probe | 26 skills, nine native role descriptors, zero errors, model/effort override argument names observed; zero inference calls |
+| Real installed payload doctor preview | 16 proposed writes, zero conflicts, no configuration changes. **Preview only**, real installation unchanged |
+| Independent QA | Six distinct existing native collaboration agents: five implementation scopes and a separate reviewer, with follow-up reviews/fixes. All blocking source findings resolved. No claimed live 128-agent swarm. |
+| Git diff | `git diff --check` passed; frozen hashes verified |
+
+The reviewer identified an abbreviated CLI duplicate-option bypass, uncertain
+stronger-model ranking, typed lifecycle/reviewer proof, path consistency,
+atomic budget enforcement, compatibility and recovery issues. Fixes were
+integrated and independently rechecked. No further blocking source defect
+identified under the cooperative sole-Overseer execution model.
+
+Commands:
+```sh
+python3 -B -m unittest discover -s tests
+python3 -B scripts/validate.py
+python3 -B scripts/native_probe.py
+python3 -B benchmarks/measure_swarm.py
+git diff --check
+```
+
+Evidence: `docs/native-probe-v45.json`, `docs/benchmark-elastic-synthetic.json`.
+
+### Synthetic elastic benchmark (128 independent work packages)
+
+| Simulated worker capacity | Idealized waves | Measured median planner overhead |
+|---:|---:|---:|
+| 6 | 22 | 514.310 ms |
+| 16 | 8 | 216.695 ms |
+| 32 | 4 | 126.260 ms |
+| 64 | 2 | 82.300 ms |
+| 128 | 1 | 63.487 ms |
+
+Five repeats, Python scheduler only. The benchmark launched zero native agents
+or inference calls; no actual AI speedup, usage consumption or high-scale
+entitlement is inferred. It is independent of the 128-reservation concurrency
+regression fixture and native descriptor probe.
+
+## Remaining release gates
+
+The source helper provides explicit runtime admission and reconciliation
+contracts; it does not launch agents itself. Native execution remains mediated
+by the active session. The isolated native probe verified metadata, not actual
+model entitlement, worker capacity, lifecycle close/reuse, custom skill runtime
+or 128 live native agent executions. In this source iteration the safe
+replacement flow requires observed termination; actual idle-worker reuse is
+not claimed. Session usage allowance and actual per-agent reasoning level are
+not reliably exposed in probe output. No separately billed API fallback was used.
+
+Next: owner reviews and commits source, verifies a bounded native runtime
+trial if authorized, then explicitly approves the managed real update after
+reviewing its exact payload preview. No automatic global skill install, account
+settings change, protected-branch mutation, or feature push.

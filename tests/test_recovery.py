@@ -113,3 +113,18 @@ class RecoveryTests(unittest.TestCase):
         result=subprocess.run(base,capture_output=True,text=True)
         self.assertEqual(result.returncode,2)
         self.assertFalse(json.loads(result.stdout)['ready_for_overseer_assessment'])
+
+    def test_elastic_recovery_requires_current_consent_and_slot_binding(self):
+        observation = {'scope':'fixture','consent_revision':'old','policy_version':'4.5-resource-v1',
+                       'active_worker_ids':['w1'],'unconfirmed_reservation_ids':['r1'],
+                       'host_evidence':'observed fixture'}
+        saved = capture(self.repo,['source.py'],self.bindings,self.session,elastic=observation)
+        self.assertFalse(self.check(saved,user_requested=True)['ready_for_overseer_assessment'])
+        self.assertTrue(self.check(saved,user_requested=True,elastic=observation)['ready_for_overseer_assessment'])
+        for key,value in (('consent_revision','new'),('active_worker_ids',[]),
+                          ('unconfirmed_reservation_ids',[]),('scope','other'),
+                          ('policy_version','5.0')):
+            changed = dict(observation, **{key:value})
+            self.assertFalse(self.check(saved,user_requested=True,elastic=changed)['ready_for_overseer_assessment'])
+        self.assertFalse(self.check(user_requested=True,elastic=observation)['ready_for_overseer_assessment'])
+        self.assertNotIn('"scope": "fixture"',json.dumps(saved))
