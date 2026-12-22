@@ -1,3 +1,27 @@
+# FNZ v4.5 source implementation — 2026-12-23
+
+Source extension on `feat/megacook-megazerg-orchestration` is implemented;
+the original v4.4 global installation remains unchanged.
+
+| Area | Source status |
+|---|---|
+| MEGACOOK / ZERG / MEGAZERG | Composable normalized high-resource routing; normal mode remains capped at six |
+| Consent and resource controls | Verified disposable preview, approval, reduction, revocation and re-warning; unknown capability/allowance conservative |
+| Scheduler and elastic ledger | Synthetic 128-slot atomic admission and six-slot waves; verified dependencies, evidence-bound lifecycle, bounded budgets, independent QA |
+| Integration | Guarded wave initialization, preview, reservation, event and status helper; no native worker launcher |
+| Recovery and installer | Source-only elastic observation binding; managed payload disposable install/update/rollback; real update not applied |
+| Native runtime | Isolated current source descriptor discovery succeeded; actual model entitlement, source-skill custom-role invocation, lifecycle/idle reuse and high-scale runtime not proven |
+
+The user approved source implementation and establishment of GitHub main at
+the previous baseline commit; the dev branch contains uncommitted local work.
+Neither installing source into the real user home nor pushing the new
+feature branch is part of this pass. See [decision](DECISIONS/elastic-high-scale.md)
+and [specification](MEGACOOK_MEGAZERG_PLAN.md) for scope/traceability.
+
+---
+
+## Historical v4.4 foundation checkpoint
+
 # Implementation checkpoint
 
 This is a working incremental foundation, not a completed v4.4 implementation. The approved

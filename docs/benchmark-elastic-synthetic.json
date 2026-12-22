@@ -1,0 +1,46 @@
+{
+  "fixture_only": true,
+  "inference_calls": 0,
+  "native_agents_launched": 0,
+  "session_usage": null,
+  "extra_api_cost_usd": 0,
+  "repeats": 5,
+  "scenarios": [
+    {
+      "synthetic_capacity": 6,
+      "simulated_packages": 128,
+      "simulated_waves": 22,
+      "peak_proposed_in_wave": 6,
+      "scheduler_median_ms": 514.31
+    },
+    {
+      "synthetic_capacity": 16,
+      "simulated_packages": 128,
+      "simulated_waves": 8,
+      "peak_proposed_in_wave": 16,
+      "scheduler_median_ms": 216.695
+    },
+    {
+      "synthetic_capacity": 32,
+      "simulated_packages": 128,
+      "simulated_waves": 4,
+      "peak_proposed_in_wave": 32,
+      "scheduler_median_ms": 126.26
+    },
+    {
+      "synthetic_capacity": 64,
+      "simulated_packages": 128,
+      "simulated_waves": 2,
+      "peak_proposed_in_wave": 64,
+      "scheduler_median_ms": 82.3
+    },
+    {
+      "synthetic_capacity": 128,
+      "simulated_packages": 128,
+      "simulated_waves": 1,
+      "peak_proposed_in_wave": 128,
+      "scheduler_median_ms": 63.487
+    }
+  ],
+  "note": "Only deterministic scheduler overhead and idealized waves; no AI speed or quota claims."
+}

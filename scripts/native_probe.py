@@ -29,6 +29,37 @@ def profiles_in_prompt(prompt, candidates):
     return sorted(names.intersection(candidates))
 
 
+def native_tool_metadata(prompt):
+    """Return descriptor observations, never inferred capacity or entitlement."""
+    known = {'spawn_agent', 'send_input', 'wait', 'close_agent', 'resume_agent',
+             'interrupt_agent', 'list_agents', 'spawn_agents_on_csv'}
+    observations = {}
+    def visit(value):
+        if isinstance(value, dict):
+            name = value.get('name')
+            properties = value.get('parameters', {}).get('properties', {}) if isinstance(value.get('parameters'), dict) else {}
+            if name == 'wait' and isinstance(properties, dict) and 'cell_id' in properties:
+                name = None  # exec cell wait is not a native worker lifecycle tool
+            if isinstance(name, str) and name in known and isinstance(value.get('parameters'), dict):
+                observations[name] = {'parameter_names': sorted(properties) if isinstance(properties, dict) else []}
+            for child in value.values():
+                visit(child)
+        elif isinstance(value, list):
+            for child in value:
+                visit(child)
+    visit(prompt)
+    return {
+        'native_tool_descriptors': observations,
+        'worker_model_parameter_visible': 'model' in observations.get('spawn_agent', {}).get('parameter_names', []),
+        'worker_effort_parameter_visible': 'reasoning_effort' in observations.get('spawn_agent', {}).get('parameter_names', []),
+        'native_worker_capacity': None,
+        'session_allowance': None,
+        'model_entitlement': None,
+        'actual_lifecycle_verified': False,
+        'note': 'Descriptor discovery is not native dispatch, entitlement, cancellation or capacity evidence.',
+    }
+
+
 def probe(installed=False):
     repo = Path(__file__).resolve().parent.parent
     with tempfile.TemporaryDirectory(prefix='fnz-native-') as temporary:
@@ -39,9 +70,14 @@ def probe(installed=False):
             shutil.copytree(repo/'skills', home/'skills')
             shutil.copytree(repo/'agents', home/'agents')
         # No auth copied. This subprocess only lists local metadata.
-        env = dict(os.environ, CODEX_HOME=str(home))
+        # Isolated probe deliberately excludes API keys, custom provider tokens,
+        # and arbitrary user environment values. Metadata requires no inference.
+        keep = ('PATH', 'LANG', 'LC_ALL', 'LC_CTYPE', 'TERM', 'SHELL', 'USER', 'LOGNAME')
+        env = dict(os.environ) if installed else {key: os.environ[key] for key in keep if key in os.environ}
+        env['CODEX_HOME'] = str(home)
         if not installed:
             env['HOME'] = str(root)
+            env['TMPDIR'] = str(root)
         process = subprocess.Popen(['codex', 'app-server'], cwd=root, env=env,
                                    stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                    stderr=subprocess.DEVNULL, text=True, bufsize=1)
@@ -77,7 +113,8 @@ def probe(installed=False):
             prompt = subprocess.run(['codex', 'debug', 'prompt-input', 'Isolated metadata probe.'],
                                     cwd=root, env=env, capture_output=True, text=True, timeout=20)
             profile_names = [p.stem for p in (repo/'agents').glob('*.toml')]
-            visible = profiles_in_prompt(json.loads(prompt.stdout), profile_names) if prompt.returncode == 0 else []
+            parsed = json.loads(prompt.stdout) if prompt.returncode == 0 else []
+            visible = profiles_in_prompt(parsed, profile_names)
             return {'transport': 'live installed app-server stdio',
                     'isolated': not installed, 'inference_calls': 0,
                     'fnz_skills': sorted(names), 'errors': errors,
@@ -85,7 +122,8 @@ def probe(installed=False):
                     'profile_evidence': 'native spawn_agent agent_type role descriptors; excludes skill metadata',
                     'prompt_input_exit': prompt.returncode,
                     'initialize_keys': sorted(initialized),
-                    'agent_runtime_selection': 'pending live inference validation'}
+                    'agent_runtime_selection': 'pending live inference validation',
+                    'capability_observations': native_tool_metadata(parsed)}
         finally:
             selector.close()
             process.terminate()

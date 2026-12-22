@@ -63,3 +63,15 @@ file arguments after options, with a regression test for the full command flow.
 
 This source tool is not added to the global installation automatically. Live
 worker cancellation/termination reconciliation remains an explicit pending gate.
+
+
+For v4.5 elastic recovery, pass `--elastic PRIVATE_OBSERVATION_JSON` at capture
+and verify. The observation must explicitly include verified scope, consent
+revision, policy version, active native worker IDs, unresolved reservation IDs
+and current host evidence. The verifier hashes scope/evidence and compares the
+identity, consent and policy bindings. Missing/changed observation blocks clean
+resumption; even an unchanged result is only readiness for Overseer assessment,
+not permission or automatic dispatch. Reconcile outstanding reservations,
+confirm actual capacity, and rerun guarded wave preview before new admission.
+The source-only recovery script does not become part of the portable helper by
+implication.

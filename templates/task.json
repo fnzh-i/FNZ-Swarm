@@ -1,17 +1,21 @@
 {
+  "schema": 2,
   "id": "example",
   "objective": "Implement one approved bounded change",
   "role": "forge",
-  "files": [
-    "src/example.py"
-  ],
+  "read_paths": ["src/shared/types.py"],
+  "write_paths": ["src/example.py"],
   "dependencies": [],
-  "acceptance": [
-    "specified regression passes"
-  ],
-  "preserved": [
-    "FROZEN decisions and existing behavior"
-  ],
+  "acceptance": ["specified regression passes"],
+  "preserved": ["FROZEN decisions and existing behavior"],
+  "risk": "moderate",
+  "review_required": true,
+  "review_of": null,
+  "review_revision": null,
+  "revision": "approved-base-revision",
   "retry_limit": 2,
-  "approved": true
+  "skills": [],
+  "approved": true,
+  "assignment_id": null,
+  "attempt_number": 0
 }

@@ -1,10 +1,10 @@
-# FNZ Swarm v4.4
+# FNZ Swarm v4.5 — source extension
 
 ![FNZ logo](assets/logo.png)
 
 Powerful when needed. Lightweight by default. Economical by design.
 
-A working incremental native Codex foundation: 26 command skills, nine specialist
+A working incremental native Codex foundation plus the opt-in v4.5 elastic source extension: 26 command skills, nine specialist
 profiles, standard-library control/ledger/checkpoint utilities and a reversible
 installer. Your current session is the Overseer. No extra head, daemon, SDK,
 database, paid provider or third-party skill is required.
@@ -15,6 +15,33 @@ release**. Native skill/role metadata is verified; live command execution,
 custom-role dispatch and always-on startup activation remain pending. Read [implementation status](docs/IMPLEMENTATION_STATUS.md),
 [compatibility](docs/COMPATIBILITY.md) and the [83-row traceability matrix](docs/REQUIREMENTS_REGISTRY.md).
 The [master plan](docs/MASTER_PLAN.md) is byte-for-byte frozen. License is undecided.
+
+
+## v4.5 high-resource modes (source implementation)
+
+- **MEGACOOK** prefers the highest verified suitable non-recursive worker
+  model/effort, while preserving the current Overseer.
+- **ZERG** supports a requested elastic ceiling up to 32; **MEGAZERG** up to
+  128, bounded by actual native capacity, resource evidence, independent work,
+  user consent, and lifecycle/ownership checks.
+- Combine them for depth and breadth. First-use and materially expanded modes
+  require explicit resource acknowledgment; no automatic paid fallback.
+
+```text
+$fnz megacook megazerg --agents 128 <task>
+```
+
+This is an intentional skill argument, not a native slash command or a promise
+of 128 concurrent agents. Normal SWARM retains its six-worker cap. Source-only
+verifications, typed lifecycle/QA evidence, guarded wave planning/reservation
+and the private versioned consent store are implemented. Native skill runtime,
+large-scale dispatch, actual model entitlement and idle-worker reuse still
+require host-specific verification. The v4.4 installed 44-file payload remains
+untouched until a separate approved update.
+
+Read the [implementation specification](docs/MEGACOOK_MEGAZERG_PLAN.md),
+[approved policy decision](docs/DECISIONS/elastic-high-scale.md) and
+[command reference](docs/COMMANDS.md#elastic-wave-lifecycle-source-and-managed-helper).
 
 Try the deterministic core locally (Python 3.9+):
 

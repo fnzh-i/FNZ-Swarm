@@ -17,3 +17,15 @@ regressions, retries, latency, observable tokens, real API charges, CPU/RAM/stor
 interventions, retrieval/discovery overhead and recovery. Separate model changes
 from orchestration effects. Do not run expensive comparisons without a bounded
 budget. Establish thresholds from actual comparable baselines, not invented targets.
+
+
+## v4.5 elastic scheduler fixture
+
+Run `python3 -B benchmarks/measure_swarm.py`; [recorded synthetic result](benchmark-elastic-synthetic.json).
+128 independent simulated work packages complete in idealized 22, 8, 4, 2
+and 1 waves with capacities 6, 16, 32, 64 and 128 respectively, without
+proposing more than the supplied capacity. Median elapsed times measure
+Python scheduling only (five repeats), not native agent inference or overall
+feature delivery. No native workers were launched by the benchmark, usage
+is unknown, extra API cost is zero. Equivalent-task native quality and usage
+benchmarks still require separately bounded native verification.

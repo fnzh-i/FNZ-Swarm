@@ -71,15 +71,42 @@ def validate_session(session):
             raise ValueError('model/effort must be known text or null')
 
 
-def capture(repo, files, bindings, session, context=None):
+def elastic_observation(value):
+    """Current caller-selected consent and live-slot evidence, never implicit."""
+    if not isinstance(value, dict) or set(value) != {
+            'scope', 'consent_revision', 'policy_version', 'active_worker_ids',
+            'unconfirmed_reservation_ids', 'host_evidence'}:
+        raise ValueError('elastic recovery requires explicit scope, consent, policy and live-slot observations')
+    for key in ('scope', 'consent_revision', 'policy_version', 'host_evidence'):
+        if not isinstance(value[key], str) or not value[key].strip():
+            raise ValueError('elastic recovery field unknown: ' + key)
+    for key in ('active_worker_ids', 'unconfirmed_reservation_ids'):
+        items = value[key]
+        if not isinstance(items, list) or any(not isinstance(i,str) or not i.strip() for i in items) or len(set(items)) != len(items):
+            raise ValueError('invalid elastic live identity observation: ' + key)
+    # Hash any description and scope instead of persisting account identifiers.
+    return {
+        'scope_sha256': hash_bytes(value['scope'].encode()),
+        'consent_revision': value['consent_revision'],
+        'policy_version': value['policy_version'],
+        'active_worker_ids': sorted(value['active_worker_ids']),
+        'unconfirmed_reservation_ids': sorted(value['unconfirmed_reservation_ids']),
+        'host_evidence_sha256': hash_bytes(value['host_evidence'].encode())
+    }
+
+
+def capture(repo, files, bindings, session, context=None, *, elastic=None):
     validate_session(session)
     base = checkpoint(repo, files)
-    return {'schema': 2, 'source': base, 'git': git_observation(repo),
-            'references': references(bindings), 'session': dict(session),
-            'context': context or {}}
+    result = {'schema': 2, 'source': base, 'git': git_observation(repo),
+              'references': references(bindings), 'session': dict(session),
+              'context': context or {}}
+    if elastic is not None:
+        result['elastic'] = elastic_observation(elastic)
+    return result
 
 
-def verify(saved, repo, bindings, session, user_requested=False):
+def verify(saved, repo, bindings, session, user_requested=False, *, elastic=None):
     validate_session(session)
     if saved.get('schema') != 2:
         raise ValueError('unsupported recovery schema')
@@ -98,6 +125,19 @@ def verify(saved, repo, bindings, session, user_requested=False):
     for key, value in session.items():
         if saved['session'].get(key) != value:
             changed.append('session:' + key)
+    if 'elastic' in saved:
+        if elastic is None:
+            changed.append('elastic:current-observation-missing')
+        else:
+            current = elastic_observation(elastic)
+            # A fresh observation can have different descriptive evidence;
+            # verified identity, scope, policy and consent must match.
+            for key in ('scope_sha256','consent_revision','policy_version',
+                        'active_worker_ids','unconfirmed_reservation_ids'):
+                if saved['elastic'].get(key) != current[key]:
+                    changed.append('elastic:'+key)
+    elif elastic is not None:
+        changed.append('elastic:checkpoint-lacks-run-binding')
     unknown = [key for key, value in session.items() if value is None]
     return {'state_unchanged': not changed, 'changes': changed,
             'user_requested': user_requested is True,

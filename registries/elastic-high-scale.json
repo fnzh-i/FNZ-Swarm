@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "decision": "FNZ-D045-ELASTIC-HIGH-SCALE",
+  "status": "approved-source-only",
+  "policy_version": "4.5-resource-v1",
+  "original_requirements": [7, 69, "SIOP"],
+  "ordinary_parallel_ceiling": 6,
+  "requested_total_ceiling": {"standard": 6, "zerg": 32, "megazerg": 128},
+  "resource_acknowledgment_required": true,
+  "extra_api_budget_usd": 0,
+  "native_entitlement_verified": false,
+  "native_large_scale_verified": false,
+  "source_decision": "docs/DECISIONS/elastic-high-scale.md",
+  "policy_reference": "skills/fnz/references/elastic-high-scale.md"
+}
